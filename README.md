@@ -183,9 +183,8 @@ python -m unittest discover -s tests -v
 
 ---
 
-## Author & Portfolio
+## Author & Contact
 
-**Ahmed Mohamed Refaat**
-
-- **GitHub:** [github.com/ahmedmohamedrefaat1](https://github.com/ahmedmohamedrefaat1)
-- **LinkedIn:** [linkedin.com/in/ahmedmohamedrefaat1](https://www.linkedin.com/in/ahmedmohamedrefaat1/)
+**Ahmed Mohamed Refaat** ·
+[LinkedIn](https://www.linkedin.com/in/ahmedmohamedrefaat1/) ·
+[GitHub](https://github.com/ahmedmohamedrefaat1)

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420">
+<defs><style>
+text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+</style></defs>
+<rect width="960" height="420" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="0" y="0" width="960" height="56" rx="12" fill="#004D5A"/>
+<rect x="0" y="44" width="960" height="12" fill="#004D5A"/>
+<text x="24" y="34" fill="#FFFFFF" font-size="18" font-weight="700">Monthly Demand vs. Forecast &amp; Weighted vs. Simple ASA (Feb–Apr 2022)</text>
+<text x="56" y="84" fill="#0F172A" font-size="14" font-weight="700">Forecasted vs. Offered Calls (Millions)</text>
+<rect x="286" y="73" width="12" height="12" rx="2" fill="#CBD5E1"/>
+<text x="303" y="83" fill="#475569" font-size="11">Forecasted</text>
+<rect x="371" y="73" width="12" height="12" rx="2" fill="#0D7A8A"/>
+<text x="388" y="83" fill="#475569" font-size="11">Offered</text>
+<line x1="56" y1="335.0" x2="446" y2="335.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="48" y="339.0" text-anchor="end" fill="#64748B" font-size="10">0.00M</text>
+<line x1="56" y1="282.7" x2="446" y2="282.7" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="48" y="286.7" text-anchor="end" fill="#64748B" font-size="10">0.25M</text>
+<line x1="56" y1="230.5" x2="446" y2="230.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="48" y="234.5" text-anchor="end" fill="#64748B" font-size="10">0.50M</text>
+<line x1="56" y1="178.2" x2="446" y2="178.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="48" y="182.2" text-anchor="end" fill="#64748B" font-size="10">0.75M</text>
+<line x1="56" y1="125.9" x2="446" y2="125.9" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="48" y="129.9" text-anchor="end" fill="#64748B" font-size="10">1.00M</text>
+<rect x="78" y="187.7" width="40" height="147.3" rx="4" fill="#94A3B8"/>
+<text x="98.0" y="181.7" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">0.70M</text>
+<rect x="124" y="241.7" width="40" height="93.3" rx="4" fill="#0D7A8A"/>
+<text x="144.0" y="235.7" text-anchor="middle" fill="#0D7A8A" font-size="10" font-weight="700">0.45M</text>
+<text x="121" y="353" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">February</text>
+<text x="121" y="368" text-anchor="middle" fill="#64748B" font-size="10">Abn: 0.48%</text>
+<rect x="208" y="130.5" width="40" height="204.5" rx="4" fill="#94A3B8"/>
+<text x="228.0" y="124.5" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">0.98M</text>
+<rect x="254" y="151.8" width="40" height="183.2" rx="4" fill="#E05263"/>
+<text x="274.0" y="145.8" text-anchor="middle" fill="#E05263" font-size="10" font-weight="700">0.88M</text>
+<text x="251" y="353" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">March</text>
+<text x="251" y="368" text-anchor="middle" fill="#64748B" font-size="10">Abn: 2.15%</text>
+<rect x="338" y="177.2" width="40" height="157.8" rx="4" fill="#94A3B8"/>
+<text x="358.0" y="171.2" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">0.75M</text>
+<rect x="384" y="246.7" width="40" height="88.3" rx="4" fill="#0D7A8A"/>
+<text x="404.0" y="240.7" text-anchor="middle" fill="#0D7A8A" font-size="10" font-weight="700">0.42M</text>
+<text x="381" y="353" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">April</text>
+<text x="381" y="368" text-anchor="middle" fill="#64748B" font-size="10">Abn: 0.50%</text>
+<line x1="485" y1="75" x2="485" y2="375" stroke="#CBD5E1" stroke-width="1"/>
+<text x="535" y="84" fill="#0F172A" font-size="14" font-weight="700">Simple Mean ASA vs. Volume-Weighted ASA</text>
+<rect x="775" y="73" width="12" height="12" rx="2" fill="#2ED1A2"/>
+<text x="792" y="83" fill="#475569" font-size="11">Simple</text>
+<rect x="840" y="73" width="12" height="12" rx="2" fill="#004D5A"/>
+<text x="857" y="83" fill="#475569" font-size="11">Weighted</text>
+<line x1="535" y1="335.0" x2="925" y2="335.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="527" y="339.0" text-anchor="end" fill="#64748B" font-size="10">0</text>
+<line x1="535" y1="277.5" x2="925" y2="277.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="527" y="281.5" text-anchor="end" fill="#64748B" font-size="10">6</text>
+<line x1="535" y1="220.0" x2="925" y2="220.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="527" y="224.0" text-anchor="end" fill="#64748B" font-size="10">12</text>
+<line x1="535" y1="162.5" x2="925" y2="162.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="527" y="166.5" text-anchor="end" fill="#64748B" font-size="10">18</text>
+<line x1="535" y1="105.0" x2="925" y2="105.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="527" y="109.0" text-anchor="end" fill="#64748B" font-size="10">24</text>
+<rect x="557" y="279.6" width="40" height="55.4" rx="4" fill="#2ED1A2"/>
+<text x="577.0" y="273.6" text-anchor="middle" fill="#0D7A8A" font-size="10" font-weight="600">5.78</text>
+<rect x="603" y="260.0" width="40" height="75.0" rx="4" fill="#004D5A"/>
+<text x="623.0" y="254.0" text-anchor="middle" fill="#004D5A" font-size="10" font-weight="700">7.83</text>
+<text x="600" y="353" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">February</text>
+<text x="600" y="368" text-anchor="middle" fill="#64748B" font-size="10">SL: 94.68%</text>
+<rect x="687" y="196.7" width="40" height="138.3" rx="4" fill="#2ED1A2"/>
+<text x="707.0" y="190.7" text-anchor="middle" fill="#0D7A8A" font-size="10" font-weight="600">14.43</text>
+<rect x="733" y="136.1" width="40" height="198.9" rx="4" fill="#E05263"/>
+<text x="753.0" y="130.1" text-anchor="middle" fill="#E05263" font-size="10" font-weight="700">20.75</text>
+<text x="730" y="353" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">March</text>
+<text x="730" y="368" text-anchor="middle" fill="#64748B" font-size="10">SL: 87.06%</text>
+<rect x="817" y="267.4" width="40" height="67.6" rx="4" fill="#2ED1A2"/>
+<text x="837.0" y="261.4" text-anchor="middle" fill="#0D7A8A" font-size="10" font-weight="600">7.05</text>
+<rect x="863" y="258.5" width="40" height="76.5" rx="4" fill="#004D5A"/>
+<text x="883.0" y="252.5" text-anchor="middle" fill="#004D5A" font-size="10" font-weight="700">7.98</text>
+<text x="860" y="353" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">April</text>
+<text x="860" y="368" text-anchor="middle" fill="#64748B" font-size="10">SL: 95.53%</text>
+<text x="24" y="402" fill="#64748B" font-size="11">Source: Verified raw CSVs (267 records). Overall Simple Mean ASA = 9.22 vs. Volume-Weighted ASA = 14.30 (+55.1%). March accounted for 81.6% of all abandoned calls.</text>
+</svg>

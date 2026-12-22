@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+<defs><style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }</style></defs>
+<rect width="960" height="360" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="0" y="0" width="960" height="56" rx="12" fill="#004D5A"/>
+<rect x="0" y="44" width="960" height="12" fill="#004D5A"/>
+<text x="24" y="34" fill="#FFFFFF" font-size="18" font-weight="700">Project-Level Performance Comparison (Replacing Pie-Chart Rate Comparisons)</text>
+<text x="36" y="88" fill="#0F172A" font-size="14" font-weight="700">Volume Share vs. Abandonment Share (%)</text>
+<rect x="330" y="77" width="12" height="12" rx="2" fill="#0D7A8A"/>
+<text x="347" y="87" fill="#475569" font-size="11">Offered %</text>
+<rect x="412" y="77" width="12" height="12" rx="2" fill="#E05263"/>
+<text x="429" y="87" fill="#475569" font-size="11">Abandoned %</text>
+<text x="36" y="131" fill="#0F172A" font-size="13" font-weight="700">Project B</text>
+<text x="36" y="148" fill="#64748B" font-size="10">899,756 calls</text>
+<rect x="128" y="117" width="213.2" height="18" rx="4" fill="#0D7A8A"/>
+<text x="347.2" y="130" fill="#0D7A8A" font-size="11" font-weight="700">51.6%</text>
+<rect x="128" y="139" width="268.0" height="18" rx="4" fill="#E05263"/>
+<text x="402.0" y="152" fill="#E05263" font-size="11" font-weight="700">64.8% (14,942)</text>
+<text x="36" y="201" fill="#0F172A" font-size="13" font-weight="700">Project A</text>
+<text x="36" y="218" fill="#64748B" font-size="10">767,109 calls</text>
+<rect x="128" y="187" width="181.7" height="18" rx="4" fill="#0D7A8A"/>
+<text x="315.7" y="200" fill="#0D7A8A" font-size="11" font-weight="700">44.0%</text>
+<rect x="128" y="209" width="133.3" height="18" rx="4" fill="#E05263"/>
+<text x="267.3" y="222" fill="#E05263" font-size="11" font-weight="700">32.3% (7,433)</text>
+<text x="36" y="271" fill="#0F172A" font-size="13" font-weight="700">Project C</text>
+<text x="36" y="288" fill="#64748B" font-size="10">78,020 calls</text>
+<rect x="128" y="257" width="18.5" height="18" rx="4" fill="#0D7A8A"/>
+<text x="152.5" y="270" fill="#0D7A8A" font-size="11" font-weight="700">4.5%</text>
+<rect x="128" y="279" width="12.0" height="18" rx="4" fill="#E05263"/>
+<text x="146.0" y="292" fill="#E05263" font-size="11" font-weight="700">2.9% (668)</text>
+<line x1="510" y1="75" x2="510" y2="320" stroke="#CBD5E1" stroke-width="1"/>
+<text x="536" y="88" fill="#0F172A" font-size="14" font-weight="700">Service Level (%) &amp; Weighted ASA</text>
+<text x="536" y="131" fill="#0F172A" font-size="13" font-weight="700">Project B</text>
+<text x="536" y="148" fill="#64748B" font-size="10">Eff: 88.8%</text>
+<rect x="625" y="117" width="260" height="18" rx="4" fill="#E2E8F0"/>
+<rect x="625" y="117" width="234.9" height="18" rx="4" fill="#E89B3C"/>
+<text x="893" y="130" fill="#0F172A" font-size="11" font-weight="700">90.33%</text>
+<text x="625" y="152" fill="#475569" font-size="11">Weighted ASA: <tspan font-weight="700" fill="#004D5A">15.86</tspan>  ·  Abandonment Rate: <tspan font-weight="700" fill="#E05263">1.66%</tspan></text>
+<text x="536" y="201" fill="#0F172A" font-size="13" font-weight="700">Project A</text>
+<text x="536" y="218" fill="#64748B" font-size="10">Eff: 90.6%</text>
+<rect x="625" y="187" width="260" height="18" rx="4" fill="#E2E8F0"/>
+<rect x="625" y="187" width="237.9" height="18" rx="4" fill="#0D7A8A"/>
+<text x="893" y="200" fill="#0F172A" font-size="11" font-weight="700">91.50%</text>
+<text x="625" y="222" fill="#475569" font-size="11">Weighted ASA: <tspan font-weight="700" fill="#004D5A">13.35</tspan>  ·  Abandonment Rate: <tspan font-weight="700" fill="#E05263">0.97%</tspan></text>
+<text x="536" y="271" fill="#0F172A" font-size="13" font-weight="700">Project C</text>
+<text x="536" y="288" fill="#64748B" font-size="10">Eff: 94.3%</text>
+<rect x="625" y="257" width="260" height="18" rx="4" fill="#E2E8F0"/>
+<rect x="625" y="257" width="247.4" height="18" rx="4" fill="#2ED1A2"/>
+<text x="893" y="270" fill="#0F172A" font-size="11" font-weight="700">95.16%</text>
+<text x="625" y="292" fill="#475569" font-size="11">Weighted ASA: <tspan font-weight="700" fill="#004D5A">5.91</tspan>  ·  Abandonment Rate: <tspan font-weight="700" fill="#E05263">0.86%</tspan></text>
+<text x="24" y="342" fill="#64748B" font-size="11">Key Insight: Project B carries 51.6% of call volume but accounts for 64.8% of all abandoned calls (14,942) and highest Weighted ASA (15.86).</text>
+</svg>

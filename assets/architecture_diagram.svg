@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310">
+<defs><style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }</style>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/></marker></defs>
+<rect width="960" height="310" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="0" y="0" width="960" height="56" rx="12" fill="#004D5A"/>
+<rect x="0" y="44" width="960" height="12" fill="#004D5A"/>
+<text x="24" y="34" fill="#FFFFFF" font-size="18" font-weight="700">Salla Call Center Analytics — End-to-End BI &amp; Verification Architecture</text>
+<rect x="24" y="92" width="165" height="130" rx="8" fill="#E0F2FE" stroke="#0D7A8A" stroke-width="1.5"/>
+<rect x="24" y="92" width="165" height="30" rx="8" fill="#0D7A8A"/>
+<rect x="24" y="112" width="165" height="10" fill="#0D7A8A"/>
+<text x="106.5" y="112" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">1. Raw Data Layer</text>
+<text x="36" y="144" fill="#0F172A" font-size="11">• 3 Monthly CSVs</text>
+<text x="36" y="164" fill="#0F172A" font-size="11">• Feb (84) · Mar (93)</text>
+<text x="36" y="184" fill="#0F172A" font-size="11">• Apr (90) = 267 rows</text>
+<text x="36" y="204" fill="#0F172A" font-size="11">• Projects A, B &amp; C</text>
+<line x1="189" y1="157.0" x2="212" y2="157.0" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="214" y="92" width="165" height="130" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+<rect x="214" y="92" width="165" height="30" rx="8" fill="#059669"/>
+<rect x="214" y="112" width="165" height="10" fill="#059669"/>
+<text x="296.5" y="112" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">2. Power Query / ETL</text>
+<text x="226" y="144" fill="#0F172A" font-size="11">• Union 3 CSV Sources</text>
+<text x="226" y="164" fill="#0F172A" font-size="11">• Type &amp; Date Parsing</text>
+<text x="226" y="184" fill="#0F172A" font-size="11">• Standardize Month</text>
+<text x="226" y="204" fill="#0F172A" font-size="11">• Python Clean Export</text>
+<line x1="379" y1="157.0" x2="402" y2="157.0" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="404" y="92" width="165" height="130" rx="8" fill="#F0FDFA" stroke="#004D5A" stroke-width="1.5"/>
+<rect x="404" y="92" width="165" height="30" rx="8" fill="#004D5A"/>
+<rect x="404" y="112" width="165" height="10" fill="#004D5A"/>
+<text x="486.5" y="112" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">3. Semantic Model</text>
+<text x="416" y="144" fill="#0F172A" font-size="11">• Sallah Project Fact</text>
+<text x="416" y="164" fill="#0F172A" font-size="11">• DAX KPI Measures</text>
+<text x="416" y="184" fill="#0F172A" font-size="11">• What-If Parameters</text>
+<text x="416" y="204" fill="#0F172A" font-size="11">• Weighted ASA Audit</text>
+<line x1="569" y1="157.0" x2="592" y2="157.0" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="594" y="92" width="165" height="130" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+<rect x="594" y="92" width="165" height="30" rx="8" fill="#B45309"/>
+<rect x="594" y="112" width="165" height="10" fill="#B45309"/>
+<text x="676.5" y="112" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">4. Power BI Report</text>
+<text x="606" y="144" fill="#0F172A" font-size="11">• Home Navigation</text>
+<text x="606" y="164" fill="#0F172A" font-size="11">• Executive Overview</text>
+<text x="606" y="184" fill="#0F172A" font-size="11">• Agent Drill-Down</text>
+<text x="606" y="204" fill="#0F172A" font-size="11">• What-If Simulator</text>
+<line x1="759" y1="157.0" x2="782" y2="157.0" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="784" y="92" width="152" height="130" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1.5"/>
+<rect x="784" y="92" width="152" height="30" rx="8" fill="#475569"/>
+<rect x="784" y="112" width="152" height="10" fill="#475569"/>
+<text x="860.0" y="112" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">5. QA &amp; Governance</text>
+<text x="796" y="144" fill="#0F172A" font-size="11">• verify_kpis.py CLI</text>
+<text x="796" y="164" fill="#0F172A" font-size="11">• unittest Suite</text>
+<text x="796" y="184" fill="#0F172A" font-size="11">• SVG Chart Exports</text>
+<text x="796" y="204" fill="#0F172A" font-size="11">• Audit &amp; Docs</text>
+<text x="24" y="270" fill="#475569" font-size="11">Reproducible Dual-Track Architecture: Power BI Desktop provides interactive executive exploration (dashboard/Salla.pbix), while Python (analysis/verify_kpis.py + tests/)</text>
+<text x="24" y="288" fill="#475569" font-size="11">independently validates every KPI, catches unweighted-average distortions, exports cleaned data, and verifies repository integrity.</text>
+</svg>
